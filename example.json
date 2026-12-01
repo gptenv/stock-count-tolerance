@@ -1,0 +1,67 @@
+{
+  "request": {
+    "book": [
+      {
+        "sku": "a",
+        "units": 100
+      },
+      {
+        "sku": "b",
+        "units": 10
+      },
+      {
+        "sku": "c",
+        "units": 0
+      }
+    ],
+    "counted": [
+      {
+        "sku": "a",
+        "units": 96
+      },
+      {
+        "sku": "b",
+        "units": 13
+      },
+      {
+        "sku": "d",
+        "units": 2
+      }
+    ],
+    "absolute_units": 2,
+    "proportional_basis_points": 500
+  },
+  "result": {
+    "lines": [
+      {
+        "sku": "a",
+        "delta": -4,
+        "allowed": 5,
+        "status": "within_tolerance"
+      },
+      {
+        "sku": "b",
+        "delta": 3,
+        "allowed": 2,
+        "status": "recount"
+      },
+      {
+        "sku": "c",
+        "delta": null,
+        "allowed": null,
+        "status": "missing_count"
+      },
+      {
+        "sku": "d",
+        "delta": 2,
+        "allowed": null,
+        "status": "unexpected_sku"
+      }
+    ],
+    "recount_skus": [
+      "b",
+      "c",
+      "d"
+    ]
+  }
+}

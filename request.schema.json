@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "book": {
+      "maxItems": 300,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sku": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "units": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000000
+          }
+        },
+        "required": [
+          "sku",
+          "units"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "counted": {
+      "maxItems": 300,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sku": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "units": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000000
+          }
+        },
+        "required": [
+          "sku",
+          "units"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "absolute_units": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100000000
+    },
+    "proportional_basis_points": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10000
+    }
+  },
+  "required": [
+    "book",
+    "counted",
+    "absolute_units",
+    "proportional_basis_points"
+  ],
+  "additionalProperties": false
+}
